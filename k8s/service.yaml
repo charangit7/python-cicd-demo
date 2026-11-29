@@ -3,11 +3,10 @@ kind: Service
 metadata:
   name: myapp-service
 spec:
-  type: NodePort
+  type: LoadBalancer
   selector:
     app: myapp
   ports:
     - protocol: TCP
-      port: 3000
+      port: 30080
       targetPort: 3000
-      nodePort: 30080
